@@ -1,0 +1,23 @@
+﻿WebToEpub - 网页转 EPUB Android 应用
+
+Copyright (C) 2026 WebToEpub contributors
+
+本程序为自由软件，依据 GNU General Public License v3.0（或更新版本）发布。
+许可全文见：https://www.gnu.org/licenses/gpl-3.0.txt
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+GNU General Public License for more details.
+
+--------------------------------------------------------------------
+
+内置用户脚本《骚扰拦截》（app/src/main/assets/scripts/harass-block.user.js）
+作者：airbash（https://github.com/AirBashX/UserScript）
+许可：GPL-3.0
+来源：https://scriptcat.org/zh-CN/script-show-page/724
